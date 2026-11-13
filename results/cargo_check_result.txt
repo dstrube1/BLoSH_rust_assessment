@@ -1,0 +1,44 @@
+dstrube@David rust_assessment % cargo check
+    Checking typenum v1.20.1
+    Checking subtle v2.6.1
+    Checking serde_core v1.0.228
+    Checking num-traits v0.2.19
+    Checking core-foundation-sys v0.8.7
+    Checking zmij v1.0.21
+    Checking cfg-if v1.0.4
+    Checking cpufeatures v0.2.17
+    Checking itoa v1.0.18
+    Checking arrayvec v0.7.6
+    Checking memchr v2.8.0
+    Checking base64 v0.21.7
+    Checking iana-time-zone v0.1.65
+    Checking chrono v0.4.44
+    Checking generic-array v0.14.7
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+    Checking digest v0.10.7
+    Checking sha2 v0.10.9
+    Checking hmac v0.12.1
+    Checking serde v1.0.228
+    Checking serde_json v1.0.149
+    Checking rust_decimal v1.41.0
+    Checking assignment v0.1.0 (/Users/dstrube/Downloads/rust_assessment)
+warning: feature `test` is declared but not used
+ --> src/main.rs:1:12
+  |
+1 | #![feature(test)]
+  |            ^^^^
+  |
+  = note: `#[warn(unused_features)]` (part of `#[warn(unused)]`) on by default
+
+warning: `assignment` (bin "assignment") generated 1 warning
+warning: unused dependency `rust_decimal_macros`
+  --> Cargo.toml:11:1
+   |
+11 | rust_decimal_macros = "1.29.1"
+   | ^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `rust_decimal_macros`
+warning: `assignment` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.12s

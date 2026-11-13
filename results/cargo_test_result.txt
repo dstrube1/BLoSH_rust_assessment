@@ -1,0 +1,35 @@
+dstrube@David rust_assessment % cargo test
+   Compiling assignment v0.1.0 (/Users/dstrube/Downloads/rust_assessment)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.85s
+     Running unittests src/main.rs (target/debug/build/assignment/00ece98673fab4c1/out/assignment-00ece98673fab4c1)
+
+running 27 tests
+test assignment_one_signatures::tests::test_format ... ok
+test assignment_one_signatures::tests::test_hash ... ok
+test assignment_three_threads::tests::bench_fifty_writes_read_until_empty_latest ... ok
+test assignment_three_threads::tests::bench_fifty_writes_read_until_empty_ordered ... ok
+test assignment_three_threads::tests::bench_fifty_writes_single_read_latest ... ok
+test assignment_three_threads::tests::bench_fifty_writes_single_read_ordered ... ok
+test assignment_one_signatures::tests::test_signing ... ok
+test assignment_three_threads::tests::bench_no_writes_ten_reads_latest ... ok
+test assignment_three_threads::tests::bench_no_writes_ten_reads_ordered ... ok
+test assignment_three_threads::tests::bench_single_write_single_read_latest ... ok
+test assignment_three_threads::tests::bench_single_write_single_read_ordered ... ok
+test assignment_three_threads::tests::test_handles_special_f64_values_latest ... ok
+test assignment_three_threads::tests::test_handles_special_f64_values_ordered ... ok
+test assignment_one_signatures::tests::test_hashes ... ok
+test assignment_three_threads::tests::test_latest_clear_wipes_data ... ok
+test assignment_three_threads::tests::test_latest_read_and_write ... ok
+test assignment_three_threads::tests::test_latest_reads_in_write_order ... ok
+test assignment_three_threads::tests::test_latest_can_write_on_one_thread_and_read_on_another ... ok
+test assignment_three_threads::tests::test_ordered_clear_wipes_data ... ok
+test assignment_three_threads::tests::test_ordered_read_and_write ... ok
+test assignment_three_threads::tests::test_ordered_can_write_on_one_thread_and_read_on_another ... ok
+test assignment_three_threads::tests::test_ordered_reads_in_write_order ... ok
+test assignment_two_data::tests::test_data_snapshot ... ok
+test assignment_two_data::tests::test_data_without_final_trade ... ok
+test assignment_two_data::tests::test_data_with_final_trade ... ok
+test assignment_three_threads::tests::bench_tenthousand_writes_read_until_empty_latest ... ok
+test assignment_three_threads::tests::bench_tenthousand_writes_read_until_empty_ordered ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
